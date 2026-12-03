@@ -1,0 +1,6 @@
+semaine_debut,semaine_fin,zone,prevision_naive,prevision_ma4,methode_retenue,prevision_retenue,prevision_arrondie
+2026-12-07,2026-12-13,A,37.0,44.75,MA4,44.75,45
+2026-12-07,2026-12-13,B,34.0,39.25,MA4,39.25,39
+2026-12-07,2026-12-13,C,40.0,34.25,MA4,34.25,34
+2026-12-07,2026-12-13,D,29.0,24.75,MA4,24.75,25
+2026-12-07,2026-12-13,E,16.0,17.0,MA4,17.0,17
